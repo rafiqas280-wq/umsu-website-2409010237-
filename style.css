@@ -1,0 +1,326 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f5f7f6;
+color:#333;
+line-height:1.6;
+}
+
+/* CONTAINER */
+
+.container{
+max-width:1200px;
+width:100%;
+margin:auto;
+padding:0 20px;
+}
+/* NAVBAR */
+
+#navbar{
+position:sticky;
+top:0;
+width:100%;
+background:#1d3127;
+color:white;
+z-index:1000;
+transition:0.3s;
+padding:8px 0;
+}
+
+.sambutan-wrapper{
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+gap:40px;
+}
+
+
+/* LOGO */
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo-img{
+height:50px;
+width:auto;
+object-fit:contain;
+display:block;
+}
+
+.logo-text h3{
+font-size:16px;
+}
+
+.logo-text p{
+font-size:12px;
+opacity:0.8;
+}
+
+/* MENU */
+
+nav{
+display:flex;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:0.2s;
+}
+
+nav a:hover{
+opacity:0.7;
+}
+
+#dark-toggle{
+padding:8px 14px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* HERO */
+
+#hero{
+min-height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(#6c5ce6,#6d9f8b);
+color:white;
+padding:20px;
+width:100%;
+}
+.hero-content{
+max-width:800px;
+width:100%;
+margin:auto;
+}
+
+.hero-content h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero-buttons{
+margin-top:25px;
+display:flex;
+gap:20px;
+justify-content:center;
+}
+
+.btn-primary{
+background:white;
+color:#0b6b3a;
+padding:12px 20px;
+text-decoration:none;
+border-radius:5px;
+}
+
+.btn-outline{
+border:2px solid white;
+padding:10px 20px;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+/* STATISTIK */
+
+#statistik{
+padding:80px 0;
+background:white;
+}
+
+.stat-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:30px;
+}
+
+.stat-box{
+background:#f3f3f3;
+padding:40px;
+border-radius:10px;
+}
+
+.stat-angka{
+font-size:40px;
+font-weight:bold;
+color:#0b6b3a;
+}
+
+/* PROGRAM */
+
+#program{
+padding:80px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+font-size:32px;
+}
+
+.program-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.program-card{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+}
+
+.program-card:hover{
+transform:translateY(-5px);
+}
+
+/* BERITA */
+
+#berita{
+background:#f4f4f4;
+padding:80px 0;
+}
+
+.news-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+.news-card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* SAMBUTAN */
+
+#sambutan{
+padding:80px 0;
+}
+
+.sambutan-wrapper{
+display:flex;
+align-items:center;
+gap:40px;
+}
+
+.rector-photo{
+font-size:120px;
+}
+
+.rector-text h2{
+margin-bottom:15px;
+}
+
+/* FOOTER */
+
+#footer{
+background:#0b6b3a;
+color:white;
+padding:50px 0;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+footer p{
+margin-top:10px;
+}
+
+.copyright{
+text-align:center;
+margin-top:30px;
+font-size:14px;
+}
+
+/* DARK MODE */
+
+.dark-mode{
+background:#121212;
+color:white;
+}
+
+.dark-mode #navbar{
+background:#111;
+}
+
+.dark-mode .program-card,
+.dark-mode .news-card,
+.dark-mode .stat-box{
+background:#1e1e1e;
+}
+.navbar-scroll{
+background:#14241d;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+nav a.active{
+border-bottom:2px solid white;
+padding-bottom:4px;
+}
+.program-card,
+.news-card,
+.stat-box{
+opacity:0;
+transform:translateY(30px);
+transition:0.6s;
+}
+
+.program-card.show,
+.news-card.show,
+.stat-box.show{
+opacity:1;
+transform:translateY(0);
+}
+.dark-mode #hero{
+background:linear-gradient(#0f2027,#203a43,#2c5364);
+color:white;
+}
+#hero{
+transition:background 0.6s ease;
+}
+.dark-mode #footer{
+background:#0a0a0a;
+color:#e0e0e0;
+}
+
+.dark-mode #footer h3,
+.dark-mode #footer h4{
+color:white;
+}
+
+.dark-mode #footer p{
+color:#bfbfbf;
+}
+img{
+max-width:100%;
+height:auto;
+display:block;
+}
+nav{
+flex-wrap:wrap;
+}
+html, body{
+overflow-x:hidden;
+}
